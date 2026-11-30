@@ -1,0 +1,14 @@
+# Directorios de construcción
+/build/
+/out/
+
+# Archivos generados durante la compilación
+*.exe
+*.o
+*.obj
+*.ii
+*.s
+
+# Configuración local
+.vscode/
+CMakeUserPresets.json
